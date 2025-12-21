@@ -1,5 +1,5 @@
 ## World Map
-This page will help explain the world of Eldralis and how we expect to bring this to life.
+![Eldvar World Map](https://imgur.com/H8j5cnB.jpeg)
 
 ## World Name and Locations
 The world is called Eldralis, the city most notable here will be Eldvar.
