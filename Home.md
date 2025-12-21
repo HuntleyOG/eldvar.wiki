@@ -7,6 +7,8 @@ Eldvar is a Text-Based MMORPG that is designed to be easy to use and accessible 
 
 ### How can I contribute or make suggestions to Eldvar?
 If you want to contribute to Eldvar, join our [Discord](https://discord.gg/MRzRSk9ucV)
+
+Monetary contributions are not being accepted at this time.
 ***
 
 ### Is there a way to test out the current version of the game?
