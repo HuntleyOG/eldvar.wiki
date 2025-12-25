@@ -1,4 +1,4 @@
-## What are Dungeons?
+## What are dungeons?
 
 ***
 
