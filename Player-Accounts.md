@@ -11,7 +11,7 @@ Characters are automatically created with the account at a baseline of skills to
 ***
 
 ### Player ID
-Players are assigned a Player ID (PID) when registering their account. This will remain unchanged for the duration of the account's life. This is used to identify an account even if things change, such as one's username. Player Identifiers will start from #000000 and build from there -- #000001, #000002, etc.
+Players are assigned a Player ID (PID) when registering their account. This will remain unchanged for the duration of the account's life. This is used to identify an account even if things change, such as one's username. Player Identifiers will start from #000000 and build from there -- #000001, #000002, etc. An example would be as follows: Huntley#000001, Brommyr#000002, Mitch#000003, etc.
 ***
 
 ### Player Profiles
