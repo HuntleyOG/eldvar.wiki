@@ -2,10 +2,10 @@
 
 ***
 
-## How to access dungeons
+### How to access dungeons
 
 ***
 
-## Rewards
+### Rewards
 
 ***
