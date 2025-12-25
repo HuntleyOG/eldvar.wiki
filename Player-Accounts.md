@@ -3,7 +3,11 @@ This section will be covering everything related to player accounts. We will exp
 ***
 
 ### Registering an account
+When registering an account, players will be asked for their username, email and password. Once provided, they will be asked to verify their email. Accounts that have not verified will retain an "Unverified" status which will limit them to certain activities in Eldvar, such as chat rooms. Once a member verifies using the email provided by Eldvar, their account will receive the "Verified" status.
 
+Upon registering an account, based on how many people have registered before they will be provided a Player Identification Number (PID) that is unique to the account. This allows for future name changes as the PID will be the unique identifier -- not the username. This will also allow for duplicate usernames.
+
+Characters are automatically created with the account at a baseline of skills to be determined still.
 ***
 
 ### Player ID
