@@ -11,9 +11,11 @@ Characters are automatically created with the account at a baseline of skills to
 ***
 
 ### Player ID
-Players are assigned a Player ID (PID) when registering their account. This will remain unchanged for the duration of the accounts life. This is used to identify an account even if things change, such as one's username. Player Identifiers will start from #000000 and build from there -- #000001, #000002, etc.
+Players are assigned a Player ID (PID) when registering their account. This will remain unchanged for the duration of the account's life. This is used to identify an account even if things change, such as one's username. Player Identifiers will start from #000000 and build from there -- #000001, #000002, etc.
 ***
 
 ### Player Profiles
+Each player will have a Public Profile that can be accessed by others on the site to check a user. Some of the elements include the username, level, join date, online / offline indicators, @handles, about section, highlights (achievements, etc.), and skill levels / totals.
 
+Players will also have the ability to customize their profiles by changing the avatar and about me sections. More customizable options may come in the future to help spice up a user's profile.
 ***
