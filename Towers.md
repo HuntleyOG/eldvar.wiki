@@ -42,7 +42,7 @@ Towers are divided into floors
 
 ***
 
-## Getting to Towers
+### Getting to Towers
 Towers are accessed through specific world locations and are not always immediately available to new players.
 
 **Access requirements may include:**
