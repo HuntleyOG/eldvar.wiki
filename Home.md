@@ -10,7 +10,7 @@ If you want to contribute to Eldvar, join our [Discord](https://discord.gg/MRzRS
 
 Monetary contributions are not being accepted at this time.
 
-If you would like to help as a developer, musician, artist, or any other role, please reach out to [Huntley](huntley@eldvar.com) or [Brommyr](brommyr@eldvar.com) with your resume.
+If you would like to help as a developer, musician, artist, or any other role, please reach out to Huntley (huntley@eldvar.com) or Brommyr (brommyr@eldvar.com) with your resume.
 ***
 
 ### Is there a way to test out the current version of the game?
