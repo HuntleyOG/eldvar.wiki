@@ -11,6 +11,7 @@ All skills share the following core principles unless otherwise stated:
 
 ### Attack
 **Category:** Combat
+
 **Primary Role:** Accuracy & Hit Chance
 
 _Attack governs the player's ability to land succesful melee hits on enemies. It does not directly increase damage, but instead how often those attacks will land._
