@@ -8,6 +8,7 @@ All skills share the following core principles unless otherwise stated:
 * Higher levels improve success rates, efficiency, and unlockables.
 * Some skills interact or scale off others
 * Skills may be soft-capped or influenced by equipment, buffs, or world states
+***
 
 ### Attack
 **Category:** Combat
