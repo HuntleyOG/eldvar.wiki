@@ -19,12 +19,15 @@ _Attack governs the player's ability to land succesful melee hits on enemies. It
 
 ### Strength
 **Category:** Combat
+
 **Primary Role:** Damage
+
 _Strength determines the players ability to deal damage with melee attacks. Can be resisted by enemies defense levels._
 ***
 
 ### Defense
 **Category:** Combat
+
 **Primary Role:** Damage Mitigation & Avoidance
 
 _Defense reduces incoming damage and increases the player's ability to successfully block, parry or evade attacks._
@@ -32,6 +35,7 @@ _Defense reduces incoming damage and increases the player's ability to successfu
 
 ### Magic
 **Category:** Combat / Utility
+
 **Primary Role:** Spellcasting & Magical Enchantments
 
 _Magic will govern a player's ability to cast spells, use magical items, or interact with otherwise arcane systems. Magic can be used both as a combat or utility tool._ 
@@ -39,6 +43,7 @@ _Magic will govern a player's ability to cast spells, use magical items, or inte
 
 ### Ranged
 **Category:** Combat
+
 **Primary Role:** Distance Combat Accuracy & Damage
 
 _Ranged will govern the player's ability to use bows, crossbows, and throwing items. This will control both the accuracy and damage done by ranged attacks._
@@ -46,6 +51,7 @@ _Ranged will govern the player's ability to use bows, crossbows, and throwing it
 
 ### Mining
 **Category:** Gathering
+
 **Primary Role:** Resource Extraction
 
 _Mining will govern the player's ability to extract ores, gems, and other rare minerals from the world of Eldralis._
@@ -53,6 +59,7 @@ _Mining will govern the player's ability to extract ores, gems, and other rare m
 
 ### Smithing
 **Category:** Production
+
 **Primary Role:** Metal Equipment Creation
 
 _Smithing will govern the players ability to refine ores, forge weapons, armor, and tools._
@@ -60,6 +67,7 @@ _Smithing will govern the players ability to refine ores, forge weapons, armor, 
 
 ### Crafting
 **Category:** Production
+
 **Primary Role:** Item Creation & Refinement
 
 _Crafting will govern the players ability to create non-metal items, tools, components, consumables, and utility items._
@@ -67,6 +75,7 @@ _Crafting will govern the players ability to create non-metal items, tools, comp
 
 ### Beast Mastery
 **Category:** Combat / Utility
+
 **Primary Role:** Creature Interation & Control
 
 _Beast Mastery will govern the player's ability to tame, command and interact with creatures and monsters in the world of Eldralis. This can be for both combat and utility situations._
