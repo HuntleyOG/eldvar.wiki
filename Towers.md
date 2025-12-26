@@ -144,7 +144,7 @@ Rewards scale with the deepest floor reached
 
 ***
 
-## Risk vs Reward Philosophy
+### Risk vs Reward Philosophy
 
 * Players are encouraged to push their limits
 
