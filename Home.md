@@ -14,6 +14,7 @@ If you would like to help as a developer, musician, artist, or any other role, p
 ***
 
 ### Is there a way to test out the current version of the game?
-If you want to see where the game is currently, you can check out our [Website](https://eldvar.com. 
+If you want to see where the game is currently, you can check out our [Website](https://eldvar.com). 
+
 It is important to note that the website is currently a proof of concept or visualization of how we would like the product to look and something to provide potential developers interested in the project. The plan is for everything currently visible to be completely re-written from the ground up using modern best practices.
 ***
